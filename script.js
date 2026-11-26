@@ -1,3 +1,5 @@
 function showMessage() {
-    alert("Welcome to ITTechGenie!");
+    alert("Welcome to ITTechGenie!")
+
+    let ;
 }
