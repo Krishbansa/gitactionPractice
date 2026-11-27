@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>GreenBasket Products</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+</nav>
+</header>
+
+<div class="products">
+
+<div class="product-card">
+<h3>Apple</h3>
+<p>₹120</p>
+<input type="number" id="appleQty" min="1" value="1">
+<button onclick="addToCart('Apple',120,'appleQty')">
+Add To Cart
+</button>
+</div>
+
+<div class="product-card">
+<h3>Milk</h3>
+<p>₹60</p>
+<input type="number" id="milkQty" min="1" value="1">
+<button onclick="addToCart('Milk',60,'milkQty')">
+Add To Cart
+</button>
+</div>
+
+<div class="product-card">
+<h3>Bread</h3>
+<p>₹40</p>
+<input type="number" id="breadQty" min="1" value="1">
+<button onclick="addToCart('Bread',40,'breadQty')">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<script src="business-logic.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

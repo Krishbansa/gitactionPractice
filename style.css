@@ -1,18 +1,78 @@
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    margin-top: 100px;
-    background-color: #f4f4f4;
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f5fff5;
 }
 
-h1 {
-    color: #0078d4;
+header{
+background:#2e7d32;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
 
-button {
-    padding: 10px 20px;
-    background-color: #0078d4;
-    color: white;
-    border: none;
-    cursor: pointer;
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:60px;
+text-align:center;
+background:linear-gradient(#66bb6a,#43a047);
+color:white;
+}
+
+.btn{
+padding:12px 20px;
+background:white;
+color:green;
+text-decoration:none;
+border-radius:8px;
+}
+
+.features{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:250px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.products{
+display:flex;
+gap:20px;
+padding:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.product-card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+text-align:center;
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+border-radius:5px;
 }
